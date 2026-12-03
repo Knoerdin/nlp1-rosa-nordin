@@ -15,13 +15,15 @@ import json
 import os
 import pickle
 import random
+import time
 
 import torch
 from peft import PeftModel
 from tqdm import tqdm
 from transformers import AutoModelForCausalLM, AutoTokenizer, set_seed
 
-from common import INSTRUCTION, MODELS, few_shot_instruction, parse_generated_string, prediction_file, user_turn
+from common import (INSTRUCTIONS, MODELS, few_shot_instruction, parse_generated_string, prediction_file, user_turn,
+                    write_meta)
 
 
 class Generation:
@@ -112,6 +114,8 @@ def main():
     parser.add_argument("--adapter_path", default=None,
                         help="directory with <model>-fold-<k>/lora-adapter; the model is saved as <model>-ft-lora")
     parser.add_argument("--instruction_type", default="0-shot", choices=["0-shot", "few-shot"])
+    parser.add_argument("--instruction", default="default", choices=list(INSTRUCTIONS),
+                        help="which instruction text (common.INSTRUCTIONS); non-default ones are added to the file name")
     parser.add_argument("--num_examples_per_class", type=int, default=1)
     parser.add_argument("--example_order", default="by_class", choices=["by_class", "shuffled"])
     parser.add_argument("--fold", type=int, default=None, help="default: every fold (fold 0 for a flat list)")
@@ -140,7 +144,8 @@ def main():
         fold_ids = [args.fold if args.fold is not None else 0]
 
     model_name = args.model_name + ("-ft-lora" if args.adapter_path else "")
-    instruction_type = args.instruction_type + (f"-{args.tag}" if args.tag else "")
+    instruction_type = (args.instruction_type + (f"-{args.instruction}" if args.instruction != "default" else "")
+                        + (f"-{args.tag}" if args.tag else ""))
     os.makedirs(args.output_path, exist_ok=True)
 
     gen = None
@@ -148,9 +153,9 @@ def main():
         if args.instruction_type == "few-shot":
             rng = random.Random(args.seed)
             instruction = few_shot_instruction(example_folds[fold]["training"], args.num_examples_per_class, rng,
-                                               args.example_order)
+                                               args.example_order, instruction=INSTRUCTIONS[args.instruction])
         else:
-            instruction = INSTRUCTION
+            instruction = INSTRUCTIONS[args.instruction]
         print(f"=== fold {fold}\n{instruction}\n===")
 
         adapter = f"{args.adapter_path}/{args.model_name}-fold-{fold}/lora-adapter" if args.adapter_path else None
@@ -158,16 +163,24 @@ def main():
             gen = None
             if torch.cuda.is_available():
                 torch.cuda.empty_cache()
-            gen =Generation(args.model_name, args.device, max_new_tokens=args.max_new_tokens, adapter_path=adapter)
+            gen = Generation(args.model_name, args.device, max_new_tokens=args.max_new_tokens, adapter_path=adapter)
 
         data = folds[fold]["validation"] if is_folds else sets
+        if torch.cuda.is_available():
+            torch.cuda.reset_peak_memory_stats()
+        start = time.time()
         results = predict(gen, data, instruction, args)
+        seconds = time.time() - start
 
         out = prediction_file(args.output_path, model_name, instruction_type, fold)
         with open(out, "w") as f:
             json.dump({str(k): v for k, v in results.items()}, f, indent=2)
         with open(out.replace(".json", ".instruction.txt"), "w") as f:
             f.write(instruction)
+        write_meta(out, inference_seconds=seconds, n=len(results), seconds_per_item=seconds / max(len(results), 1),
+                   peak_gpu_mem_gb=torch.cuda.max_memory_allocated() / 1024**3 if torch.cuda.is_available() else None,
+                   device=torch.cuda.get_device_name(0) if torch.cuda.is_available() else args.device,
+                   args=vars(args))
         print("saved", out)
 
 

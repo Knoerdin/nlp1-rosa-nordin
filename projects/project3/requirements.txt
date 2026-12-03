@@ -1,0 +1,9 @@
+# Project 3 = the course requirements plus the Hugging Face stack for the LLM scripts.
+#   pip install -r projects/project3/requirements.txt
+-r ../../requirements.txt
+transformers
+peft
+trl
+accelerate
+sentencepiece   # T5 tokenizer of the DIPPER paraphraser
+protobuf

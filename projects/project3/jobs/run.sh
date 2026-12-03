@@ -16,6 +16,10 @@ date '+[%H:%M:%S-%d/%m/%y]'
 
 # Change these to where the repository and its virtual environment are on Snellius
 PROJECT_HOME=${HOME}/nlp1-rosa-nordin
+
+# If you created .venv with a Python from `module load`, load the same modules here (see `module avail Python`):
+# module load 2025
+# module load Python/<the version you used>
 source ${PROJECT_HOME}/.venv/bin/activate
 
 # If your home quota fills up, keep the Hugging Face models (and NLTK data) somewhere bigger, e.g.:

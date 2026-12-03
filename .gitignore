@@ -24,3 +24,6 @@ projects/src/embedders/
 uv.lock
 pyproject.toml
 .venv
+
+# Snellius job logs
+projects/project3/jobs/logs/
