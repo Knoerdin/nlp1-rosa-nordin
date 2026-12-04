@@ -1,0 +1,172 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: In the cap era no goalie has played as much as [NAME] has the last 2 years on a per games basis
+Answer: admiration
+Input: That’s awesome! VPD and the Mounties should do the same here.
+Answer: admiration
+Input: good guy win
+Answer: admiration
+Input: >a water molecule spends around 600 years in Lake Superior. I guess it takes a while lol
+Answer: amusement
+Input: not at all lol. me and my friends are makeout sluts though
+Answer: amusement
+Input: El oh el that was fucking funny
+Answer: amusement
+Input: Fuck calm down [NAME]
+Answer: anger
+Input: Omg enough of all the damn hashtags, it’s not 2016 anymore
+Answer: anger
+Input: I have failed you [NAME]. I have failed you.
+Answer: anger
+Input: You fucked up. You trusted them.
+Answer: annoyance
+Input: [NAME] was caught stealing his neighbors newspapers. He pockets all the money that is given to him and he does not use it effectively. [NAME] sad "life"
+Answer: annoyance
+Input: What a fucking moronic jackass. "This is what happened with my piece of shit dad so you have to experience it too"
+Answer: annoyance
+Input: Ya, he’s a lot better. If someone maxes dlo that will be the new [NAME] contract.
+Answer: approval
+Input: I believe if he did (and she didn’t) then he SHOULD be in even more trouble. They can easily fact check that.
+Answer: approval
+Input: I agree you need to plan ahead. But you can't build infrastructure that will be heavily under-utilised and drive you broke to make.
+Answer: approval
+Input: Enjoy friend.
+Answer: caring
+Input: Don’t worry, we can be crucified together 🙌🏿
+Answer: caring
+Input: I do know a few fellows who didn't get accepted until a full month after. Just chill until then. Good luck!
+Answer: caring
+Input: I don’t know how to write odds for an event as certain as that.
+Answer: confusion
+Input: Not sure if this means solution or obtrusion.
+Answer: confusion
+Input: Isn't that why [NAME] is playing him?
+Answer: confusion
+Input: If she was in that mode, why would this guy even be in consideration for a Super Bowl date? 
+Answer: curiosity
+Input: It's the right sub but why did we even set-up so defensively in the first place? Utterly bizarre.
+Answer: curiosity
+Input: How are you 100% positive that you're pregnant if you haven't taken a test yet?
+Answer: curiosity
+Input: I need to save this for hipster resistance supporters
+Answer: desire
+Input: Someone get us a [NAME] version of the [NAME] nice lead meme!!!
+Answer: desire
+Input: Good for you bb. I wish you all kind of life gains
+Answer: desire
+Input: I almost didn't finish this stranger mission because I just *knew* it was going to be bad.
+Answer: disappointment
+Input: I had smoothies in the past with these packets. Solid as fuck. Dragonfruit one too.
+Answer: disappointment
+Input: Our knight in shining armor. I'll miss those high socks
+Answer: disappointment
+Input: "Sign our petition to make Qwandor the dragon a male! There are already enough girl characters. We don't need a third!"
+Answer: disapproval
+Input: I hate people using the [NAME] to look “deep” on instagram posts like that. It gets on my nerves so much
+Answer: disapproval
+Input: Its an unpopular opinion because it kind of makes you sound lika a douchebag and its lowkey homophobic edit:meant to reply to [NAME]
+Answer: disapproval
+Input: This is the worst take I have ever heard on cooking ever.
+Answer: disgust
+Input: just awful I'm gonna throw a barbeque to get back at them
+Answer: disgust
+Input: Pins are given out? My store hordes that shit like there’s a coming apocalypse and pins are the only thing that will save them.
+Answer: disgust
+Input: I feel uncomfortable how we didn’t see him resurface...
+Answer: embarrassment
+Input: Look at their post history, they're just spouting nonsense to get a rise out of people. Dont be the guy that falls for it, its embarassing
+Answer: embarrassment
+Input: Shame Saints aren't even going to get a LBP out of this game, feels like that's the minimum deserved
+Answer: embarrassment
+Input: Lmfao. Omg I’m dead. Please do more of these somehow
+Answer: excitement
+Input: > Inflatable M'lady Guys I found my new flair
+Answer: excitement
+Input: I didn't even know there were two types of strep. That's very interesting!
+Answer: excitement
+Input: Then he stabbed like five cops and hid in a haystack
+Answer: fear
+Input: That’s terrifying
+Answer: fear
+Input: You are not wrong. I have learned about myself alot while on drugs. Sometimes it's scarry when i find out how limited my mind is.
+Answer: fear
+Input: Thanks, just bought this!
+Answer: gratitude
+Input: Ah okay, thanks!
+Answer: gratitude
+Input: Thank you very much.
+Answer: gratitude
+Input: You forgot about Argentina, 30k people died here because of the USA
+Answer: grief
+Input: I am so terribly sorry you lost your dad to this horrendous disease. Judging by this photo, he had a terrific smile.
+Answer: grief
+Input: This comment killed me. RIP in pieces.
+Answer: grief
+Input: My life is complete
+Answer: joy
+Input: One of the greatest moments of my life, to date
+Answer: joy
+Input: You don't need to escape to have fun, if you want to win just get some friends to play with.
+Answer: joy
+Input: I just love the look of most benzos. Bars of course the most. But a handful of 10mg valiums or 2mg klonopin is also mouth watering :)
+Answer: love
+Input: I love this one too "I like to be spoiled and will spoil my man as well" Men translate this into "Pay me for sex"
+Answer: love
+Input: I love [NAME] but its been 1 year
+Answer: love
+Input: I'd worry about traffic more than the TSA.
+Answer: nervousness
+Input: 60 young men standing around... "Look out that old native dude is coming right at us... DEFENSIVE POSITIONS SHIELDS UP!"
+Answer: nervousness
+Input: No particular sauce, I'm just kinda tired of having to search that tiny lil speck of pan for at least 2 minutes before I find it.
+Answer: nervousness
+Input: I reported you :-) Expect to find your comment deleted within a few hours :-)
+Answer: optimism
+Input: if your former manager is receptive in re-hiring you, it's a positive first step. your email is fine. good luck!
+Answer: optimism
+Input: I think we'll find out how apt this comparison is within the next few years.
+Answer: optimism
+Input: Everyone hates these posts but when we do post them it’s because we too are also proud of the work we do. Congrats!
+Answer: pride
+Input: I personally am very proud to be a vegetable. Corn, to be exact. Corn pride y'all
+Answer: pride
+Input: Or maybe just don't have a family and you're financially secured for life.
+Answer: pride
+Input: I just realized, what point are you trying to argue here? Because I have no idea where you're trying to go with this conversation.
+Answer: realization
+Input: This is the sort of chucklefuck who finds himself saying "and there was nothing I could do" after a mishap... often.
+Answer: realization
+Input: Ah I didn't know that. I meant this [NAME] ad:
+Answer: realization
+Input: Dude was okay?! Oh thank god, i figured at best paralyzed from the waist down
+Answer: relief
+Input: And oof for the red car
+Answer: relief
+Input: She knew the magic words. Luckily it doesn't seem like anyone else was harmed.
+Answer: relief
+Input: And they could have kids... yeah sorry. I’m dumb
+Answer: remorse
+Input: Your body, your choice. Sorry it had to mean the end of the relationship. But it's better now rather than later as tensions grow. 
+Answer: remorse
+Input: sorry mr brolobo
+Answer: remorse
+Input: Gave ya an upvote but sadly, by reading this thread its not going to help
+Answer: sadness
+Input: Normally yeah but that was my friends first match ever and to encounter such a killer, who was running noed too is kinda disheartening for him
+Answer: sadness
+Input: Which one had to shower outside with the hose... [NAME]? That one was so sad to me
+Answer: sadness
+Input: Pretty stock standard winger. Depth at a good club, regular starter at a bad club kinda deal
+Answer: surprise
+Input: Important part of this, surprising it's not there. 
+Answer: surprise
+Input: With those pieces I’d be surprised 😒
+Answer: surprise
+Input: I really try to not use that terminology as it is inconsistent and was made up by people who know little to nothing about firearms.
+Answer: neutral
+Input: Also a lot of houses in the US might not have too many neighbours. It’s a lot more sparse out there
+Answer: neutral
+Input: Related question: is there a level cap? EDIT: I mean for the account, not the characters.
+Answer: neutral

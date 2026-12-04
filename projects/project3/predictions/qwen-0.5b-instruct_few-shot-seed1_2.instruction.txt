@@ -1,0 +1,60 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: What a wonderful world
+Answer: admiration
+Input: Lol. Weed is a he'll of a drug. I'm not changing a thing. Prey away.
+Answer: amusement
+Input: the media ruined a kid's life for no reason
+Answer: anger
+Input: Still annoying.
+Answer: annoyance
+Input: Yeah, because it’s soooo arduous to look at someone’s profile for five seconds. 
+Answer: approval
+Input: Lots of tourists like taking pictures with the locals. Don't feel so bad, OP. It's also entirely possible your father was mistaken. 
+Answer: caring
+Input: Always thought that was funny but is it a reference to anything?
+Answer: confusion
+Input: Have you tried warm tea with honey?? That always helps my kids throats when they are sore!
+Answer: curiosity
+Input: This just makes me want sushi.
+Answer: desire
+Input: See, I missed it completey, so they must have glossed over it fast. 
+Answer: disappointment
+Input: Newcastle too. Fake snow news!
+Answer: disapproval
+Input: Oh thats weird. It opens the google maps app installed on my phone so i dont have that problem.
+Answer: disgust
+Input: Unlucky, pricks.
+Answer: embarrassment
+Input: Oh forgive us for trying to make an exciting atmosphere at our homecourt.
+Answer: excitement
+Input: or a horrible night of 15/4/4
+Answer: fear
+Input: Haaaaa this was just on OZ the other night. Thanks.
+Answer: gratitude
+Input: Ironic. He could save others from death, but not himself.
+Answer: grief
+Input: She want to take it slow, I can see that... I deal with those girls all the time, they my favorite 
+Answer: joy
+Input: [NAME] damn it I love this but it had a STRONG socialist undertone and I just can’t fw that
+Answer: love
+Input: Oh, their theme gives me anxiety.
+Answer: nervousness
+Input: I'm very motivated to make things as easy/optimized as possible so that I can be as lazy as possible.
+Answer: optimism
+Input: I feel truly honored that you gave up the jubilation of being the only person to see that peanut and sharing it with us
+Answer: pride
+Input: “And that’s it, that’s all I’m missing”
+Answer: realization
+Input: At least they didn’t destroy the shoes
+Answer: relief
+Input: Nah, lady will come to the resc... oh, sorry, forgot
+Answer: remorse
+Input: Topic change #4. This is getting sad.
+Answer: sadness
+Input: Man you'd be shocked to know some women still remain passive even when married.
+Answer: surprise
+Input: Perhaps they did and downvoted the quality of the article. Maybe you're just trying to insert your own bias here?
+Answer: neutral

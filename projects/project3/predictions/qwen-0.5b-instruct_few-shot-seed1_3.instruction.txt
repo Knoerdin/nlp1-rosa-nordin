@@ -1,0 +1,60 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: What a wonderful world
+Answer: admiration
+Input: Old school runescape, make an Ironman. It changes the game and makes everything so much more meaningful and fun :) hardcore if you enjoy stress
+Answer: amusement
+Input: Yeah wat a fucking knob right? Fucking nick...
+Answer: anger
+Input: Still annoying.
+Answer: annoyance
+Input: Yeah, because it’s soooo arduous to look at someone’s profile for five seconds. 
+Answer: approval
+Input: Lots of tourists like taking pictures with the locals. Don't feel so bad, OP. It's also entirely possible your father was mistaken. 
+Answer: caring
+Input: I honestly can't remember how many things ended up in my hair for this very reason. Break out the peanut butter and conditioner, OP.
+Answer: confusion
+Input: How about What's New Pussycat? With a playing of Its Not Unusual every seventh time.
+Answer: curiosity
+Input: i just hope both teams are having fun :)
+Answer: desire
+Input: America can out-lazy your ass any day.
+Answer: disappointment
+Input: I mean, this very post is climate change denial related, which has zero to do with the second amendment, so I don't get your point 
+Answer: disapproval
+Input: Oh thats weird. It opens the google maps app installed on my phone so i dont have that problem.
+Answer: disgust
+Input: Unlucky, pricks.
+Answer: embarrassment
+Input: Oh forgive us for trying to make an exciting atmosphere at our homecourt.
+Answer: excitement
+Input: or a horrible night of 15/4/4
+Answer: fear
+Input: Thanks for the link. She actually likes some of the stuff!
+Answer: gratitude
+Input: It’s been 2 hours, OP died for a noble cause.
+Answer: grief
+Input: This story puts me in the mood for a jolly rancher
+Answer: joy
+Input: I like Shred 415
+Answer: love
+Input: Oh, their theme gives me anxiety.
+Answer: nervousness
+Input: Glad I could help!
+Answer: optimism
+Input: He was so proud of it, too ...
+Answer: pride
+Input: “And that’s it, that’s all I’m missing”
+Answer: realization
+Input: At least they didn’t destroy the shoes
+Answer: relief
+Input: Apologies. My point still stands. A .8% lead is an insignificant majority at best. Saying one demograohic is most of the population is a bit misleading
+Answer: remorse
+Input: Topic change #4. This is getting sad.
+Answer: sadness
+Input: Man you'd be shocked to know some women still remain passive even when married.
+Answer: surprise
+Input: Perhaps they did and downvoted the quality of the article. Maybe you're just trying to insert your own bias here?
+Answer: neutral

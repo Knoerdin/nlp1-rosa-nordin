@@ -1,0 +1,172 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: Her parents are raising her to be a terrible person. Fantastic.
+Answer: admiration
+Input: The sound ISN'T mixed terribly like in high school kids and a nice taxidermised bear in the USA, a beautiful day!".
+Answer: admiration
+Input: That pizza looks good
+Answer: admiration
+Input: But if the dentist makes you wait more than 15 minutes, you are legally allowed to leave. ^I'm ^just ^kidding, ^you ^probably ^should ^stay.
+Answer: amusement
+Input: Class topper meant something way different when I was growing up lol
+Answer: amusement
+Input: And why does he shame women for choosing a beautiful person over an ugly guy lol?
+Answer: amusement
+Input: Shit he gets too close to a girl and she's liable to hit him with roach spray.
+Answer: anger
+Input: Find a new doctor. If he isn't willing to treat people because of political affiliation then he's a horrible doctor and an even worse person.
+Answer: anger
+Input: How is one not amused by that? I can't imagine being angry even if it was my lunch. lmao...
+Answer: anger
+Input: Excuse me who the hell is that?
+Answer: annoyance
+Input: Oh goody, another idiot trying to tell other people what we believe. You are trolling, end of fact.
+Answer: annoyance
+Input: Of course these are all conspiracy theory shitposts BUT just because he got squeezed out, doesn’t mean they want him playing for a rival team.
+Answer: annoyance
+Input: Women should have all the same rights as men. That does not include ending another human’s life.
+Answer: approval
+Input: Exactly what i was thinking!
+Answer: approval
+Input: Agreed but I’ll still take kpins if they’re available
+Answer: approval
+Input: Stay strong.
+Answer: caring
+Input: He’s not that into you. Move on.
+Answer: caring
+Input: If you’re in public, I suggest you hide your concern as much as you can.
+Answer: caring
+Input: is the entire cast at least on there and not cut off at the bottom like the other pic I saw here?
+Answer: confusion
+Input: What if I don't fully have feelings for her and just really like her cuteness
+Answer: confusion
+Input: Why is anyone surprised. It has never worked.
+Answer: confusion
+Input: Wow you think 15 downvotes in Reddit from the YIMBY cult has any meaning? I didn't say anything pertaining to economics.
+Answer: curiosity
+Input: "Can I speak to the Suns' manager?"
+Answer: curiosity
+Input: Will I get banned if i say "Boy I sure do love *collapsible bed word*"
+Answer: curiosity
+Input: Man I really need to get back into this show
+Answer: desire
+Input: Here, you are among friends. I wish we all could meet you in real life and surround you with smiles and hugs. Are you in Utah? 
+Answer: desire
+Input: Yea we need more good news to give other people hope, enough hope to give them a helpfull push to pursue what they really want. 
+Answer: desire
+Input: The reduction in class size seems pretty small and insignificant.
+Answer: disappointment
+Input: supposed to be brain ache but I am too tired with all these losses i have
+Answer: disappointment
+Input: It’s ironically calling British people ugly as a meme i guess
+Answer: disappointment
+Input: "I don't socialize because i'm unhappy and i'm unhappy because I don't socialize". -Socially anxious bastard
+Answer: disapproval
+Input: I don't know why he'd take it like that, he was gone for so long so someone was going to do a show like that.
+Answer: disapproval
+Input: Censoring criticism and discussion is a very slippery slope.
+Answer: disapproval
+Input: Perfect example of the disgusting misuse of ‘Orwellian’ on this website
+Answer: disgust
+Input: Looks like he has a history of being an awful human:
+Answer: disgust
+Input: No. It’s not. This is disgusting behavior and anyone who supports it is a fool.
+Answer: disgust
+Input: How insulting . . . to Beavis and Butthead
+Answer: embarrassment
+Input: I don’t even try to make shots like this myself. So I gotta watch other people make them.
+Answer: embarrassment
+Input: [NAME] were the peak memes back when I first started on Reddit. Honestly none of the meme subs are good, they're all pretty cringy. 
+Answer: embarrassment
+Input: Oh wow. Gotta visit it one day.
+Answer: excitement
+Input: >It's always possible they will bring back an older villain that is behind [NAME] Ah yes. I can't wait for the [NAME] 3.0/Snoke 2.0
+Answer: excitement
+Input: I’LL SEE YOU AGAIN NEXT TIME
+Answer: excitement
+Input: The third picture is creepy.
+Answer: fear
+Input: Don’t worry, he’s more afraid of you than you are of him. Just act tough, it’ll work...maybe...
+Answer: fear
+Input: I know 😢 it’s one of my life’s goals to see a moose in real life despite how terrified I will be lol!!
+Answer: fear
+Input: >Ordinary Men by [NAME] Thanks for the recommendation. Got it ordered on kindle from Amazon.
+Answer: gratitude
+Input: Thanks, just bought this!
+Answer: gratitude
+Input: I really like this OP, going to start doing something similar - thank you! 
+Answer: gratitude
+Input: It’s been 2 hours, OP died for a noble cause.
+Answer: grief
+Input: He's eating cheese and watching football in the sky now. Rest in peace!
+Answer: grief
+Input: Lost my only grandfather two years ago to Alzheimer's, this is great news knowingly this disease sucks
+Answer: grief
+Input: Hey. As long as the person I help is better off than when I first saw them, I’m happy.
+Answer: joy
+Input: *Most of us are happy to help.
+Answer: joy
+Input: That was a joke omg
+Answer: joy
+Input: [NAME] damn I love [NAME].
+Answer: love
+Input: Love Myself by [NAME]. It’s a song about touching yourself. Kids were singing it.
+Answer: love
+Input: Ikr... it’s a sin in itself to use [NAME] to instil fear and hate, [NAME] is love not hate and he loves all of us
+Answer: love
+Input: Feeling insecure now
+Answer: nervousness
+Input: I'm worried that [NAME] throwing away a future career by running for President.
+Answer: nervousness
+Input: Worrying what other people think is what collectivists have brainwashed you to think and feel. You are just a coward making excuses for your cowardice.
+Answer: nervousness
+Input: Going by it's [NAME] rating though, the district should be leaning blue. 
+Answer: optimism
+Input: My boyfriend is transitioning and I hope he turns out as handsome as you!
+Answer: optimism
+Input: I honestly hope you do that
+Answer: optimism
+Input: Meh, I still rock my Burns jersey with pride. 
+Answer: pride
+Input: Proud of you!
+Answer: pride
+Input: I'm an inspiring man
+Answer: pride
+Input: You do realize that this is the sub for non-Trump supporters to come ask questions to [NAME] supporters. The OPs are all non-Trump supporters
+Answer: realization
+Input: I see you've bought into the utter fantasy of UK house price fake news The average semi detached house price is £227,912
+Answer: realization
+Input: When he puts it in too fast and you don't have time to let your walls expands, this is exactly how it feels... 
+Answer: realization
+Input: She knew the magic words. Luckily it doesn't seem like anyone else was harmed.
+Answer: relief
+Input: Totally!! It was such a relief to see that I wasn't the only one (female HL in a DB).
+Answer: relief
+Input: Ah so gang rapes aren't a thing anymore, eh? Glad to hear that. 
+Answer: relief
+Input: It means that [NAME] campaign colluded, contrary to them saying otherwise. Sorry if you voted to advance Russian interests.
+Answer: remorse
+Input: I have a bad feeling I’m gonna regret not tuning into this
+Answer: remorse
+Input: Sorry your right
+Answer: remorse
+Input: [NAME] is often regarded as strategically the worst Lord in the series because of this. [NAME]
+Answer: sadness
+Input: This hit way too close to home. I’m suing for emotional damage.
+Answer: sadness
+Input: Kinda sad to laugh at people who really need serious help.
+Answer: sadness
+Input: The comment was so terrible. I can’t believe it made the final cut.
+Answer: surprise
+Input: I’m surprised that any of this is considered that big of a deal. At least he wasn’t molesting little kids.
+Answer: surprise
+Input: the father sending up 4 donuts every morning via stair lift to dtr, before she even comes down to breakfast, wonders if he is enabling her.
+Answer: surprise
+Input: That jawn looks lactose free. Get that cheese mixed in that jawn.
+Answer: neutral
+Input: I expected the windows to burst. Definitely not expected THAT.
+Answer: neutral
+Input: Mother, Grandmother, Aunts. 
+Answer: neutral

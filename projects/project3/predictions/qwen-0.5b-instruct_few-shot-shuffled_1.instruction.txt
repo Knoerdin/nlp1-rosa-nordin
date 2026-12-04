@@ -1,0 +1,60 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: ....it’s just raining on my face
+Answer: neutral
+Input: Now I feel like an idiot calling it a beamer for the 15 years I played baseball.
+Answer: embarrassment
+Input: Nowadays I get nervous watching Steelers defense. Back then, I couldn't wait to see what they'd do next.
+Answer: nervousness
+Input: The only thing missing from their stupid play book is some sort of weapons of mass destruction hysteria
+Answer: realization
+Input: This team is so untalented.
+Answer: disappointment
+Input: [NAME] has been somehow worse than [NAME] so far. Do we have any other subs who couldve played as wingers?
+Answer: curiosity
+Input: Don't worry, with a lifestyle that requires them to have a new hip before the age of 20 they won't be making it much further.
+Answer: caring
+Input: I don't care for [NAME] but I still love this. Like it or not, he represents us.
+Answer: love
+Input: Agreed haha.
+Answer: amusement
+Input: I was wondering the same thing
+Answer: surprise
+Input: youve never played against a good support [NAME] then
+Answer: grief
+Input: Nor am I as his servant. Though seeing him happy is awesome!
+Answer: admiration
+Input: I mean purely in the context of these pants he isn’t wrong
+Answer: approval
+Input: Lol I wish
+Answer: desire
+Input: I hope you bundle up too, Mr. President. 
+Answer: optimism
+Input: Damn. As a [NAME] [NAME] I fear who the last Greek restauranteur in this death triangle will be :(
+Answer: fear
+Input: Oh, sorry
+Answer: remorse
+Input: Got married so I don't have to worry about it.
+Answer: relief
+Input: Ahhh yes, the I can be making close to 6 figures job that no one will ever disclose. Highly doubt it bro. 
+Answer: confusion
+Input: I can feel that man's feelings and I'm crying
+Answer: sadness
+Input: Wow [NAME] went cold... can’t wait to see [NAME] find out why!
+Answer: excitement
+Input: And then in a weird twist her family tries him for murder. Haha!
+Answer: disgust
+Input: Yeah, but the sound of a fork against the stainless would be absolutely unbearable. 
+Answer: annoyance
+Input: This brings a smile to my face
+Answer: joy
+Input: Been looking at Panthera, will take a look at RAP N. Thanks for the consideration of my big hands :D
+Answer: gratitude
+Input: Explain why you think it’s not. Not that I disagree, but explain your thoughts.
+Answer: disapproval
+Input: That's nothing, before BSE we did horrible things with bone meal animal feed. Cannibal cows.
+Answer: pride
+Input: You don't go to college to learn. You go to college to have sex with college girls.
+Answer: anger

@@ -1,0 +1,60 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: These damn kids with their Rage Against the Machine and their nae-naeing.
+Answer: neutral
+Input: put on some real filthy porn before running errands, that'll leave the parents with having to answer really awkward questions 
+Answer: embarrassment
+Input: Nowadays I get nervous watching Steelers defense. Back then, I couldn't wait to see what they'd do next.
+Answer: nervousness
+Input: Rotfl! 🤣🤣🤣 I'll have to turn on caption from now on...
+Answer: realization
+Input: Is it wrong that I've been really disappointed that I haven't gotten to try out my new snowblower? :-/
+Answer: disappointment
+Input: I'M MR. [NAME]! HOW DID WE GET ROPED INTO THIS?
+Answer: curiosity
+Input: Have a nice day sport.
+Answer: caring
+Input: I don't care for [NAME] but I still love this. Like it or not, he represents us.
+Answer: love
+Input: Lmao what a guy
+Answer: amusement
+Input: I was wondering the same thing
+Answer: surprise
+Input: [NAME] death is just so..... senseless. Why? WHY??? The based gods have forsaken us
+Answer: grief
+Input: I’m here for a final set match TB like this match deserves!
+Answer: admiration
+Input: I mean purely in the context of these pants he isn’t wrong
+Answer: approval
+Input: He was transgender or wanted to be as well. Super rare case in a few ways.
+Answer: desire
+Input: ...*rip everyone who didnt go to college and instead paid your way through a degree which is hopefully a net return*
+Answer: optimism
+Input: Damn. As a [NAME] [NAME] I fear who the last Greek restauranteur in this death triangle will be :(
+Answer: fear
+Input: Oh, sorry
+Answer: remorse
+Input: #I am relaxed
+Answer: relief
+Input: Yeah, the death of pharmaceutical producers seems like a weird thing to root for.
+Answer: confusion
+Input: felt that so hard too
+Answer: sadness
+Input: Right? That's news to me. I'll be excited when that happens, I wonder how that works.
+Answer: excitement
+Input: Basic translation "I'd rape you if I weren't a virgin!" Super creepy.
+Answer: disgust
+Input: “[NAME] = [NAME] = [NAME]” 🤣😂 It truly takes a DEVOTED moron to embrace that nonsense.
+Answer: annoyance
+Input: Glad to see we are still around :).
+Answer: joy
+Input: [NAME], Thank you!
+Answer: gratitude
+Input: No, lots of people in that area do that. Hire someone to do your taxes because it'll be a nightmare and so will your commute
+Answer: disapproval
+Input: Ahhhh [NAME], you’ve done it again.
+Answer: pride
+Input: I provoked by breathing too hard. And yes, I hate that. 
+Answer: anger

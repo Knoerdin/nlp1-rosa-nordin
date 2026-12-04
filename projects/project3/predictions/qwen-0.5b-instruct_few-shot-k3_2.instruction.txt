@@ -1,0 +1,172 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: I’m here for a final set match TB like this match deserves!
+Answer: admiration
+Input: It's a beautiful video of family and [NAME] finally accepting [NAME] as a brother is one of the highlights of the show
+Answer: admiration
+Input: good guy win
+Answer: admiration
+Input: >a water molecule spends around 600 years in Lake Superior. I guess it takes a while lol
+Answer: amusement
+Input: ya lol i’m not here to depress myself more than i already am
+Answer: amusement
+Input: He’s been a duke homer since the 90s lol at this point In his career we know what we’re getting with [NAME]
+Answer: amusement
+Input: Fuck calm down [NAME]
+Answer: anger
+Input: [NAME] is a MOTHERFUCKER
+Answer: anger
+Input: [NAME]!
+Answer: anger
+Input: You fucked up. You trusted them.
+Answer: annoyance
+Input: Also assumes a kid only has one teacher K-12 at school. Which is ridiculous.
+Answer: annoyance
+Input: What a fucking moronic jackass. "This is what happened with my piece of shit dad so you have to experience it too"
+Answer: annoyance
+Input: Will do tonight!
+Answer: approval
+Input: Have to admit, a completed quest log would've been nice.
+Answer: approval
+Input: No I am still friends with the person I value his friendship he can just be...judgy?
+Answer: approval
+Input: Enjoy friend.
+Answer: caring
+Input: Nothing of value lost then. They didn't really give a shit before so it doesn't matter now. Move on and cultivate new relationships.
+Answer: caring
+Input: I do know a few fellows who didn't get accepted until a full month after. Just chill until then. Good luck!
+Answer: caring
+Input: I don’t know how to write odds for an event as certain as that.
+Answer: confusion
+Input: Not sure if this means solution or obtrusion.
+Answer: confusion
+Input: ...and? 20 year olds aren't incapable of not being hypocritical shit-stirrers?
+Answer: confusion
+Input: If she was in that mode, why would this guy even be in consideration for a Super Bowl date? 
+Answer: curiosity
+Input: who's to late?
+Answer: curiosity
+Input: How are you 100% positive that you're pregnant if you haven't taken a test yet?
+Answer: curiosity
+Input: Create new holidays. We need a Ralsei day where we celebrate fluffy bois.
+Answer: desire
+Input: this strikes me hard. I wish i knew my way out of this
+Answer: desire
+Input: I wish my mom was like you. Moms like her make us feel like our whole life has just been an identity crisis.
+Answer: desire
+Input: I almost didn't finish this stranger mission because I just *knew* it was going to be bad.
+Answer: disappointment
+Input: I had smoothies in the past with these packets. Solid as fuck. Dragonfruit one too.
+Answer: disappointment
+Input: Our knight in shining armor. I'll miss those high socks
+Answer: disappointment
+Input: "Sign our petition to make Qwandor the dragon a male! There are already enough girl characters. We don't need a third!"
+Answer: disapproval
+Input: I’ve still not noticed the kid
+Answer: disapproval
+Input: Its an unpopular opinion because it kind of makes you sound lika a douchebag and its lowkey homophobic edit:meant to reply to [NAME]
+Answer: disapproval
+Input: (apparenlty) a lawyer sending incriminating text message to a paralegal. this has to be really bad lawyer...
+Answer: disgust
+Input: just awful I'm gonna throw a barbeque to get back at them
+Answer: disgust
+Input: I had to put Bird Box because it's the only direct to streaming movie I saw. I feel dirty.
+Answer: disgust
+Input: I never knew cringing could be so ...cathartic.
+Answer: embarrassment
+Input: Look at their post history, they're just spouting nonsense to get a rise out of people. Dont be the guy that falls for it, its embarassing
+Answer: embarrassment
+Input: I have secondhand embarrassment for them both.
+Answer: embarrassment
+Input: Ding ding ding! We have a winner!
+Answer: excitement
+Input: Super excited to watch them in Syracuse next year. Might actually spring for season tickets
+Answer: excitement
+Input: I didn't even know there were two types of strep. That's very interesting!
+Answer: excitement
+Input: Goosebumps had the same take on those too. Those books used to scare the shit out of me
+Answer: fear
+Input: Must be a terrible swim team. The only thing that your neck beard does is accentuates your double chin.
+Answer: fear
+Input: Looks like they did it to scare everyone else on the road as a dominance game.
+Answer: fear
+Input: Thank you! :)
+Answer: gratitude
+Input: glad to hulp
+Answer: gratitude
+Input: Thank you very much.
+Answer: gratitude
+Input: You forgot about Argentina, 30k people died here because of the USA
+Answer: grief
+Input: This comment killed me. RIP in pieces.
+Answer: grief
+Input: They probably died anyways
+Answer: grief
+Input: Our team just gave up the moment that happened and all went to top lane to have a b-step party with the other team
+Answer: joy
+Input: You don't need to escape to have fun, if you want to win just get some friends to play with.
+Answer: joy
+Input: I'm also enjoying it I like mixing the colors the most.
+Answer: joy
+Input: i like the poster
+Answer: love
+Input: I love this; now when commies say they had the word "libertarian" first, we can say we had class analysis first!
+Answer: love
+Input: I love [NAME] but its been 1 year
+Answer: love
+Input: Really worried about NISA translating it, but at this point I don't care any more, as long as we get an english version of it.
+Answer: nervousness
+Input: It gives me a weird feeling as someone not named [NAME]. It's a very heeby jeeby inducing phrase.
+Answer: nervousness
+Input: I’m tired from working hard and I want someone to snuggle me to sleep
+Answer: nervousness
+Input: I reported you :-) Expect to find your comment deleted within a few hours :-)
+Answer: optimism
+Input: I hope she lives to be 200, just to piss them off.
+Answer: optimism
+Input: I think we'll find out how apt this comparison is within the next few years.
+Answer: optimism
+Input: My jersey has the great number 10 on it!!
+Answer: pride
+Input: I personally am very proud to be a vegetable. Corn, to be exact. Corn pride y'all
+Answer: pride
+Input: Or maybe just don't have a family and you're financially secured for life.
+Answer: pride
+Input: I just realized, what point are you trying to argue here? Because I have no idea where you're trying to go with this conversation.
+Answer: realization
+Input: This is the sort of chucklefuck who finds himself saying "and there was nothing I could do" after a mishap... often.
+Answer: realization
+Input: Ah I didn't know that. I meant this [NAME] ad:
+Answer: realization
+Input: Dude was okay?! Oh thank god, i figured at best paralyzed from the waist down
+Answer: relief
+Input: Resting up after a furious weekend of #MAGAboys hate. A xer has needs for xedz beauty rest
+Answer: relief
+Input: Resetting a dislocated knee hurts like hell but it feels a lot better immediately after.
+Answer: relief
+Input: And they could have kids... yeah sorry. I’m dumb
+Answer: remorse
+Input: Your body, your choice. Sorry it had to mean the end of the relationship. But it's better now rather than later as tensions grow. 
+Answer: remorse
+Input: sorry mr brolobo
+Answer: remorse
+Input: Welcome to the depressed group
+Answer: sadness
+Input: Watching Revenge sometimes makes me cry, thinking back to when I tried to memorize that song, and listened to it over and over.
+Answer: sadness
+Input: Which one had to shower outside with the hose... [NAME]? That one was so sad to me
+Answer: sadness
+Input: Pretty stock standard winger. Depth at a good club, regular starter at a bad club kinda deal
+Answer: surprise
+Input:  ### A surprise, to be sure, but a welcome one 
+Answer: surprise
+Input: With those pieces I’d be surprised 😒
+Answer: surprise
+Input: It was still controversial at the time which was my point.
+Answer: neutral
+Input: Also a lot of houses in the US might not have too many neighbours. It’s a lot more sparse out there
+Answer: neutral
+Input: [NAME] is Asian. She is also white. She has talked before about how she does not like people to erase either half of her.
+Answer: neutral

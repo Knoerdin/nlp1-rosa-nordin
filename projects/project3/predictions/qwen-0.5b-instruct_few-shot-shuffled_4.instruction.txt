@@ -1,0 +1,60 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: Never thought I’d see a comrade here
+Answer: surprise
+Input: Some seriously embarrassingly bad fan fiction too
+Answer: embarrassment
+Input: I don't care for [NAME] but I still love this. Like it or not, he represents us.
+Answer: love
+Input: U get an updoot from one sad person to another
+Answer: sadness
+Input: Is it wrong that I've been really disappointed that I haven't gotten to try out my new snowblower? :-/
+Answer: disappointment
+Input: What country are you in? That makes a big difference for context of advice.
+Answer: curiosity
+Input: Have a nice day sport.
+Answer: caring
+Input: I'm not surprised at all considering, you know, buzzfeed 
+Answer: realization
+Input: I guess "hungasfuck" or whatever is not doing gif recipe vids anymore lol
+Answer: amusement
+Input: I’m sure the hornet will be happy if their curse is over!
+Answer: optimism
+Input: [NAME] death is just so..... senseless. Why? WHY??? The based gods have forsaken us
+Answer: grief
+Input: In the cap era no goalie has played as much as [NAME] has the last 2 years on a per games basis
+Answer: admiration
+Input: I mean purely in the context of these pants he isn’t wrong
+Answer: approval
+Input: Link pls, I need to see this! ( I bet he dropped it)
+Answer: desire
+Input: Nowadays I get nervous watching Steelers defense. Back then, I couldn't wait to see what they'd do next.
+Answer: nervousness
+Input: Damn. As a [NAME] [NAME] I fear who the last Greek restauranteur in this death triangle will be :(
+Answer: fear
+Input: Would you please link the thread about what cheaters think when they leave the marriage.
+Answer: neutral
+Input: Yeah, and [NAME] is not the guy he initially accused of murder. I'm not sure what the confusion is here
+Answer: confusion
+Input: you got me [NAME]
+Answer: remorse
+Input: Maybe. It's an interesting theory for sure :)
+Answer: excitement
+Input: thats the future right there, robots trying to help but destroying your whole home in the process. 
+Answer: disgust
+Input: If we backed a second referendum and the Lib Dems were at 10% I'd be pretty annoyed to be honest. Cheeky sods.
+Answer: annoyance
+Input: Glad to see we are still around :).
+Answer: joy
+Input: Ah ok, will do, and thanks!
+Answer: gratitude
+Input: I don’t ever remember pithy. Childish and churlish feels more apt
+Answer: disapproval
+Input: This is the single most wholesome thing I've seen on reddit. Proud.
+Answer: pride
+Input: America is not a country, it's a fucking business. if you have zero money, no one cares about you.
+Answer: anger
+Input: You sound like a douche.
+Answer: relief

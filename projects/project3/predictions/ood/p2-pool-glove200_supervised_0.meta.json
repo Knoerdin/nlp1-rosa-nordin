@@ -1,0 +1,22 @@
+{
+  "inference_seconds": 0.34619808197021484,
+  "n": 2000,
+  "seconds_per_item": 0.00017309904098510742,
+  "device": "cuda",
+  "system": "p2-pool-glove200",
+  "config": {
+    "kind": "pool",
+    "hidden_dim": 128,
+    "dropout": 0.1,
+    "num_epochs": 20,
+    "patience": 3,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001
+  },
+  "fold": 0,
+  "train_seconds": 20.252102851867676,
+  "best_epoch": 18,
+  "epochs_run": 20,
+  "trainable_parameters": 29340
+}

@@ -1,0 +1,28 @@
+{
+  "inference_seconds": 23.66185760498047,
+  "n": 2000,
+  "seconds_per_item": 0.011830928802490235,
+  "peak_gpu_mem_gb": 3.4782347679138184,
+  "device": "NVIDIA A100-SXM4-40GB",
+  "args": {
+    "input_path": "projects/project3/data/ood_set.pkl",
+    "output_path": "projects/project3/predictions/ood",
+    "examples_path": "projects/project3/data/cross_validation_sets.pkl",
+    "model_name": "qwen-0.5b-instruct",
+    "adapter_path": null,
+    "instruction_type": "few-shot",
+    "instruction": "default",
+    "num_examples_per_class": 1,
+    "example_order": "by_class",
+    "fold": null,
+    "decoding": "greedy",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "retries": 3,
+    "max_new_tokens": 20,
+    "batch_size": 64,
+    "seed": 0,
+    "tag": null,
+    "device": "cuda"
+  }
+}

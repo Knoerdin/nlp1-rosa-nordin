@@ -1,0 +1,14 @@
+{
+  "fold": 0,
+  "input_path": "projects/project3/data/cross_validation_sets.pkl",
+  "output_path": "projects/project3/data/paraphrases",
+  "lex_diversity": 40,
+  "order_diversity": 20,
+  "top_p": 0.75,
+  "top_k": null,
+  "max_length": 512,
+  "num_samples_per_class": 100,
+  "seed": 42,
+  "paraphrase_model": "DipperParaphraser",
+  "num_paraphrased": 2400
+}

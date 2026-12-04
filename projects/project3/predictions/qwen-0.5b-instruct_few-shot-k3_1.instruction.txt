@@ -1,0 +1,172 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: Nor am I as his servant. Though seeing him happy is awesome!
+Answer: admiration
+Input: Meh good introduction. Sadly I am a pro philosopher so know all of this
+Answer: admiration
+Input: good guy win
+Answer: admiration
+Input: Lol OK. I guess we'll skip over the "generally accepted" part of the definition cuz why not, eh?
+Answer: amusement
+Input: He’s been a duke homer since the 90s lol at this point In his career we know what we’re getting with [NAME]
+Answer: amusement
+Input: Like....what even is the purpose of that lie? Ahaha
+Answer: amusement
+Input: I KILL YOU SCUM
+Answer: anger
+Input: This just makes me angry.
+Answer: anger
+Input: Nashville as a whole is easily one of the most classist, racist, judgemental, prejudiced cities I've set foot in. 
+Answer: anger
+Input: Voting for someone to tax you to death makes no sense
+Answer: annoyance
+Input: The thing to understand about [NAME] is that he's a complete moron.
+Answer: annoyance
+Input: We need to do something about [NAME] because he's fucking my fantasy team up
+Answer: annoyance
+Input: Will do tonight!
+Answer: approval
+Input: Have to admit, a completed quest log would've been nice.
+Answer: approval
+Input: No I am still friends with the person I value his friendship he can just be...judgy?
+Answer: approval
+Input: That's the idea, don't be so indignant that I called out your bs.
+Answer: caring
+Input: Be careful, or he'll have to use 10% of his power on you!
+Answer: caring
+Input: I do know a few fellows who didn't get accepted until a full month after. Just chill until then. Good luck!
+Answer: caring
+Input: mayhaps (I do not know what you mean)
+Answer: confusion
+Input: Not sure if this means solution or obtrusion.
+Answer: confusion
+Input: I think I saw some eyeball flying!
+Answer: confusion
+Input: If she was in that mode, why would this guy even be in consideration for a Super Bowl date? 
+Answer: curiosity
+Input: Can you believe that? I mean that, THAT is what I call posing. Missed a that
+Answer: curiosity
+Input: Game of the conference season so far and ESPN screws up the stream with only a link to the game in Spanish?
+Answer: curiosity
+Input: Now I just want to see every scene with [NAME] in it with [NAME] following him around playing the theme.
+Answer: desire
+Input: I wish. Chalk it up to a brain fart
+Answer: desire
+Input: Think we need a sub dedicated to miserable reviews.
+Answer: desire
+Input: I almost didn't finish this stranger mission because I just *knew* it was going to be bad.
+Answer: disappointment
+Input: And the players who are older than me are retiring and it looks like I might never play professional baseball.
+Answer: disappointment
+Input: Our knight in shining armor. I'll miss those high socks
+Answer: disappointment
+Input: "Sign our petition to make Qwandor the dragon a male! There are already enough girl characters. We don't need a third!"
+Answer: disapproval
+Input: No! My furniture is floating!
+Answer: disapproval
+Input: The University of Essex was a mistake. They're not even good at sports.
+Answer: disapproval
+Input: A derogatory term.
+Answer: disgust
+Input: that was a horrible call
+Answer: disgust
+Input: Underrated comment.
+Answer: disgust
+Input: Seeing [NAME] score on them was unbelievable. How embarrassing!
+Answer: embarrassment
+Input: Still pretty embarrasing though :p
+Answer: embarrassment
+Input: Looks like the walk of shame. Heading home after a night of partying and to much drinking.
+Answer: embarrassment
+Input: Oh wow. Gotta visit it one day.
+Answer: excitement
+Input: >It's always possible they will bring back an older villain that is behind [NAME] Ah yes. I can't wait for the [NAME] 3.0/Snoke 2.0
+Answer: excitement
+Input: I’LL SEE YOU AGAIN NEXT TIME
+Answer: excitement
+Input: They are dangerous AF. I had a student faceplant and break her face, and my daughter's friend hit his head and is in a coma.
+Answer: fear
+Input: Gonna warn you, that path is a lot more dangerous than you would think...
+Answer: fear
+Input: Kind of wish they recorded a video of the shard of glass moving through the heart, we would all pee a little in our pants.
+Answer: fear
+Input: Thanks! I'm going to Middlebury this fall but that's going on my resumé for the rest of my life tbh
+Answer: gratitude
+Input: Hey thanks!
+Answer: gratitude
+Input: Thank you & my heartfelt condolences. Snap in to a watermelon and drink to forget.
+Answer: gratitude
+Input: Rip the guy from psych
+Answer: grief
+Input: You forgot about Argentina, 30k people died here because of the USA
+Answer: grief
+Input: The lucky ones died quick
+Answer: grief
+Input: My mom signed me up when I was 15. Wow that was a fun weekend. /s
+Answer: joy
+Input: My life is complete
+Answer: joy
+Input: Ooh, and they make the joke be able to be known by everyone so viewer thinks they are special
+Answer: joy
+Input: I love the fact that he is a complicated character makes it challenging
+Answer: love
+Input: This is actually fascinating. I actually love this. Please don't call the cops.
+Answer: love
+Input: I love your your moment, too many favs I but first that comes to mind is [NAME] finally suits up as [NAME] 
+Answer: love
+Input: Oh, their theme gives me anxiety.
+Answer: nervousness
+Input: He's so intimidating...
+Answer: nervousness
+Input: I find sativa makes me paranoid/anxious as hell. Indica calms me down more. Smoking too much of any strain makes me anxious by time though
+Answer: nervousness
+Input: So no resignation or impeachment. Bummer. Naive me had high hopes the great [NAME] wouldn't escape the noose this time.
+Answer: optimism
+Input: self fulfilling prophecies are always quite fascinating
+Answer: optimism
+Input: I hope the guys play 60 minutes tonight! Have a nice day everyone c:
+Answer: optimism
+Input: New Year, new you. I'm proud of you. 
+Answer: pride
+Input: he is. he will make the Browns proud!
+Answer: pride
+Input: I waited 15 days for this joke, I'm so proud of this community.
+Answer: pride
+Input: That I was unbreakable. It took some serious injuries in “high school” until I realized that I wasn’t.
+Answer: realization
+Input: Oh whoops, I misread the original comment
+Answer: realization
+Input: Ah from what I understood you could barely read the biggest line on the chart. I thought this was a general statement.
+Answer: realization
+Input: Sport shooting can be done with air guns. Problem solved.
+Answer: relief
+Input: At least my suffering is over.
+Answer: relief
+Input: Dude was okay?! Oh thank god, i figured at best paralyzed from the waist down
+Answer: relief
+Input: Oh sorry- to be clearer, I meant everyone not on the APP looking for a scooter will get sick of seeing random scooters. 
+Answer: remorse
+Input: I’m sorry :(
+Answer: remorse
+Input: And they could have kids... yeah sorry. I’m dumb
+Answer: remorse
+Input: But it'll hurt
+Answer: sadness
+Input: Did you hear about that old Italian chef? Sadly, he pasta way.
+Answer: sadness
+Input: Yeah.. like 30ish BBs deep I don’t think about it twice, just re-jam and be a sad boy. But we are so fucking deep...
+Answer: sadness
+Input: I am so thrilled that you broke through that constraining ceiling, or that "tunnel vision".
+Answer: surprise
+Input: It surprises me that he's a mod some days...
+Answer: surprise
+Input: Can't believe people like this actually exist.
+Answer: surprise
+Input: I'm in disbelief people think women can't be FA.
+Answer: neutral
+Input: ya - but I think the question is about using infusions to treat acute pain; not about giving dissociative doses for procedures.
+Answer: neutral
+Input: Me to anyone:
+Answer: neutral

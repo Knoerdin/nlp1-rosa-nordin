@@ -1,0 +1,60 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: The Coming Home Network. And [NAME] is a convert who has really good books.
+Answer: admiration
+Input: It's actually pretty fun, or it would be if it would run properly...
+Answer: amusement
+Input: Who the hell has reddit in anything other than dark mode ??
+Answer: anger
+Input: Feminist narrative... it's always the mans fault even when he's helping someone out, sleeping, and gets murdered.
+Answer: annoyance
+Input: PS4 with pure vanilla setting, after a little practice counter GB and feint is the easiest thing to do
+Answer: approval
+Input: Whatever you do, don't give your virginity to anyone. You will regret it if you give it up cheaply. 
+Answer: caring
+Input: I am confusion.
+Answer: confusion
+Input: How is recognizing a sovereign country as a country hate?
+Answer: curiosity
+Input: I wish that I could do this and have someone genuinely care, and have it not be a therapist cause I can't afford it. 
+Answer: desire
+Input: I went to the pharmacy to get vaccinated (sign said for free) and they turned me down for not having health insurance... so
+Answer: disappointment
+Input: You only saw one piece of luggage. I’m not a fan of overly criticizing the things we don’t see.
+Answer: disapproval
+Input: If she deleted your Snapchat just because you showed up to a bingo, then it seems she's a bit of a bad person
+Answer: disgust
+Input: The questions are normal enough, but all at once and leading with them is a little weird.
+Answer: embarrassment
+Input: As a kid, I was way more excited to see the [NAME] truck.
+Answer: excitement
+Input: As a closing TM, that’s terrifying. 
+Answer: fear
+Input: Thanks. I want to travel the world but have no reasonable way of affording it.
+Answer: gratitude
+Input: I think he is dead but he died long before the supposed raid. He was old and sick, dying of kidney failure.
+Answer: grief
+Input: Luckiest I’ve been is getting the toy I actually wanted from a McDonald’s happy meal.
+Answer: joy
+Input: i love [NAME] and [NAME] so much, but... [NAME], my dudes.
+Answer: love
+Input: Feeling insecure now
+Answer: nervousness
+Input: We can hope
+Answer: optimism
+Input: Everyday, always, I am a hero inside my head
+Answer: pride
+Input: I mean everyone already knows what u like so its gonna be weird
+Answer: realization
+Input: [NAME], Big Bang Theory is terrible so glad it's going to be gone.
+Answer: relief
+Input: Apologies, I should have been more specific. Where abouts is JD? 
+Answer: remorse
+Input: I miss being little 😭😭😭
+Answer: sadness
+Input: I didn’t know [NAME] was a boxer, he can take a punch though!
+Answer: surprise
+Input: Then check out their full line! You can be offended by all their herring names!
+Answer: neutral

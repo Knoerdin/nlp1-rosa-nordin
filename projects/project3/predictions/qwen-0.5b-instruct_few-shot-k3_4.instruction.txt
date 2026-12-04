@@ -1,0 +1,172 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: In the cap era no goalie has played as much as [NAME] has the last 2 years on a per games basis
+Answer: admiration
+Input: That’s awesome! VPD and the Mounties should do the same here.
+Answer: admiration
+Input: good guy win
+Answer: admiration
+Input: >a water molecule spends around 600 years in Lake Superior. I guess it takes a while lol
+Answer: amusement
+Input: not at all lol. me and my friends are makeout sluts though
+Answer: amusement
+Input: El oh el that was fucking funny
+Answer: amusement
+Input: Fuck calm down [NAME]
+Answer: anger
+Input: You’re a women hating racist. That’s what you are. Stop talking shite and trying to pretend otherwise
+Answer: anger
+Input: [NAME], I hate [NAME].
+Answer: anger
+Input: You fucked up. You trusted them.
+Answer: annoyance
+Input: [NAME] was caught stealing his neighbors newspapers. He pockets all the money that is given to him and he does not use it effectively. [NAME] sad "life"
+Answer: annoyance
+Input: What a fucking moronic jackass. "This is what happened with my piece of shit dad so you have to experience it too"
+Answer: annoyance
+Input: Ya, he’s a lot better. If someone maxes dlo that will be the new [NAME] contract.
+Answer: approval
+Input: yeah, it's basically Hillsong with sugary shakes pretending to be food. 
+Answer: approval
+Input: Wow first fight in a while where I don't want either dude to lose.
+Answer: approval
+Input: Enjoy friend.
+Answer: caring
+Input: I care too much about what others think. Constantly trying to cater to their feelings or worrying about their opinions.
+Answer: caring
+Input: I do know a few fellows who didn't get accepted until a full month after. Just chill until then. Good luck!
+Answer: caring
+Input: I don’t know how to write odds for an event as certain as that.
+Answer: confusion
+Input: Not sure if this means solution or obtrusion.
+Answer: confusion
+Input: ... the eagle was chosen as the emblem of US in 1782. How are your timelines this messed up?
+Answer: confusion
+Input: If she was in that mode, why would this guy even be in consideration for a Super Bowl date? 
+Answer: curiosity
+Input: One of the 10 most expensive buildings ever constructed in the world - is that acceptable to you?
+Answer: curiosity
+Input: How are you 100% positive that you're pregnant if you haven't taken a test yet?
+Answer: curiosity
+Input: I need to save this for hipster resistance supporters
+Answer: desire
+Input: I wish my family was a gov so I could charge random people on the street for my family's mess ups :/
+Answer: desire
+Input: Good for you bb. I wish you all kind of life gains
+Answer: desire
+Input: I almost didn't finish this stranger mission because I just *knew* it was going to be bad.
+Answer: disappointment
+Input: I had smoothies in the past with these packets. Solid as fuck. Dragonfruit one too.
+Answer: disappointment
+Input: Our knight in shining armor. I'll miss those high socks
+Answer: disappointment
+Input: "Sign our petition to make Qwandor the dragon a male! There are already enough girl characters. We don't need a third!"
+Answer: disapproval
+Input: Hostile ? I disagree.
+Answer: disapproval
+Input: Its an unpopular opinion because it kind of makes you sound lika a douchebag and its lowkey homophobic edit:meant to reply to [NAME]
+Answer: disapproval
+Input: I hate that. PC is way better for using the internet. I also hate how all the important features for the website missing on phone version.
+Answer: disgust
+Input: just awful I'm gonna throw a barbeque to get back at them
+Answer: disgust
+Input: Pins are given out? My store hordes that shit like there’s a coming apocalypse and pins are the only thing that will save them.
+Answer: disgust
+Input: I feel uncomfortable how we didn’t see him resurface...
+Answer: embarrassment
+Input: Look at their post history, they're just spouting nonsense to get a rise out of people. Dont be the guy that falls for it, its embarassing
+Answer: embarrassment
+Input: You know, I was wrong. I always assumed false dichotomy was their favorite fallacy when it's clearly strawman.
+Answer: embarrassment
+Input: Lmfao. Omg I’m dead. Please do more of these somehow
+Answer: excitement
+Input: Excited for this project to be finished when I retire in 30 something years.
+Answer: excitement
+Input: I didn't even know there were two types of strep. That's very interesting!
+Answer: excitement
+Input: Then he stabbed like five cops and hid in a haystack
+Answer: fear
+Input: That’s terrifying
+Answer: fear
+Input: You are not wrong. I have learned about myself alot while on drugs. Sometimes it's scarry when i find out how limited my mind is.
+Answer: fear
+Input: Thank you.
+Answer: gratitude
+Input: Ah okay, thanks!
+Answer: gratitude
+Input: Thank you very much.
+Answer: gratitude
+Input: You forgot about Argentina, 30k people died here because of the USA
+Answer: grief
+Input: This comment killed me. RIP in pieces.
+Answer: grief
+Input: They probably died anyways
+Answer: grief
+Input: And then you got a little vacation from work too! :D
+Answer: joy
+Input: You don't need to escape to have fun, if you want to win just get some friends to play with.
+Answer: joy
+Input: Good news though. Yesterday the devs were running test server during the morning.
+Answer: joy
+Input: I figured, just thought I’d throw it out there. Love you :)
+Answer: love
+Input: I love how she has no idea what to do. Like stop drop and roll 🤦‍♂️
+Answer: love
+Input: I love [NAME] but its been 1 year
+Answer: love
+Input: I'm getting worried
+Answer: nervousness
+Input: 60 young men standing around... "Look out that old native dude is coming right at us... DEFENSIVE POSITIONS SHIELDS UP!"
+Answer: nervousness
+Input: No particular sauce, I'm just kinda tired of having to search that tiny lil speck of pan for at least 2 minutes before I find it.
+Answer: nervousness
+Input: I reported you :-) Expect to find your comment deleted within a few hours :-)
+Answer: optimism
+Input: Well hopefully we’ll find out how hard her life was tonight ☺️
+Answer: optimism
+Input: I think we'll find out how apt this comparison is within the next few years.
+Answer: optimism
+Input: In my school we have specific councilors for the students matched alphabetically. Mine just sucks.
+Answer: pride
+Input: I'm an inspiring man
+Answer: pride
+Input: I personally am very proud to be a vegetable. Corn, to be exact. Corn pride y'all
+Answer: pride
+Input: I think you responded to the wrong comment.
+Answer: realization
+Input: I know that, but it just reminds me of darkest dungeon too
+Answer: realization
+Input: This is the sort of chucklefuck who finds himself saying "and there was nothing I could do" after a mishap... often.
+Answer: realization
+Input: Finally! Somebody who legitimately hates planet Jupiter!
+Answer: relief
+Input: Dude was okay?! Oh thank god, i figured at best paralyzed from the waist down
+Answer: relief
+Input: Going to bed early never works for me. Sleeping in is the only way I feel rested.
+Answer: relief
+Input: I’d keep at this line of dialogue but I’ve got to rewind some videocassettes, sorry. Carry on without me.
+Answer: remorse
+Input: And they could have kids... yeah sorry. I’m dumb
+Answer: remorse
+Input: Your body, your choice. Sorry it had to mean the end of the relationship. But it's better now rather than later as tensions grow. 
+Answer: remorse
+Input: So Green Bay doesn't get him... I'd be sad for the kid.
+Answer: sadness
+Input: Gave ya an upvote but sadly, by reading this thread its not going to help
+Answer: sadness
+Input: Normally yeah but that was my friends first match ever and to encounter such a killer, who was running noed too is kinda disheartening for him
+Answer: sadness
+Input: It surprises me that he's a mod some days...
+Answer: surprise
+Input: Pretty stock standard winger. Depth at a good club, regular starter at a bad club kinda deal
+Answer: surprise
+Input: [NAME] should have come back. I'm surprised you could get any worse than the s10 one but shit i was wrong.
+Answer: surprise
+Input: Very little, and yet, some days, even that is too much :P
+Answer: neutral
+Input: Just got home from school. How are we doing
+Answer: neutral
+Input: Also a lot of houses in the US might not have too many neighbours. It’s a lot more sparse out there
+Answer: neutral

@@ -1,0 +1,31 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are:
+- admiration: finding something impressive or worthy of respect
+- amusement: finding something funny or being entertained
+- anger: a strong feeling of displeasure or antagonism
+- annoyance: mild anger, irritation
+- approval: having or expressing a favorable opinion
+- caring: displaying kindness and concern for others
+- confusion: lack of understanding, uncertainty
+- curiosity: a strong desire to know or learn something
+- desire: a strong feeling of wanting something or wishing for something to happen
+- disappointment: sadness or displeasure caused by the nonfulfillment of one's hopes or expectations
+- disapproval: having or expressing an unfavorable opinion
+- disgust: revulsion or strong disapproval aroused by something unpleasant or offensive
+- embarrassment: self-consciousness, shame, or awkwardness
+- excitement: feeling of great enthusiasm and eagerness
+- fear: being afraid or worried
+- gratitude: a feeling of thankfulness and appreciation
+- grief: intense sorrow, especially caused by someone's death
+- joy: a feeling of pleasure and happiness
+- love: a strong positive emotion of regard and affection
+- nervousness: apprehension, worry, anxiety
+- optimism: hopefulness and confidence about the future or the success of something
+- pride: pleasure or satisfaction due to one's own achievements or the achievements of those close to oneself
+- realization: becoming aware of something
+- relief: reassurance and relaxation following release from anxiety or distress
+- remorse: regret or guilty feeling
+- sadness: emotional pain, sorrow
+- surprise: feeling astonished, startled by something unexpected
+- neutral: no particular emotion is expressed
+Just respond with the name of the emotion.

@@ -1,0 +1,23 @@
+{
+  "inference_seconds": 2.1439216136932373,
+  "n": 9089,
+  "seconds_per_item": 0.00023588091249788067,
+  "device": "cuda",
+  "system": "p2-lstm-glove200",
+  "config": {
+    "kind": "lstm",
+    "lstm_hidden": 128,
+    "hidden_dim": 128,
+    "dropout": 0.1,
+    "num_epochs": 20,
+    "patience": 3,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001
+  },
+  "fold": 3,
+  "train_seconds": 20.04301118850708,
+  "best_epoch": 4,
+  "epochs_run": 8,
+  "trainable_parameters": 189084
+}

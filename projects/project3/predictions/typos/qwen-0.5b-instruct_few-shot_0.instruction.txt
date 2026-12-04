@@ -1,0 +1,60 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: Her parents are raising her to be a terrible person. Fantastic.
+Answer: admiration
+Input: LOL at this question! If he follows the sub...just read the topics for opinions! I call BS!
+Answer: amusement
+Input: And also, turning someone's hands into spaghetti is cruel and inhumane and not a reasonable punishment for theft.
+Answer: anger
+Input: “Start caring about Reddit downvotes” has to be the weirdest life advice I’ve received in years.
+Answer: annoyance
+Input: We've been pretty good for the most part the last 5 years. I mean, [NAME] saying [NAME] betrayed him isn't ideal but could be worse. 
+Answer: approval
+Input: Same! Makes me want to hug them and feed them milk.
+Answer: caring
+Input: Idk how you can be definite about that considering [NAME] has never been rocked before.
+Answer: confusion
+Input: It's crazy that I just saw like seven clashing patterns and immidiately thought "oh yes, eastern Europe". Why is that?
+Answer: curiosity
+Input: I hope [NAME] has something cooking. I wanted [NAME] back
+Answer: desire
+Input: me. i’m the problem. i don’t think anyone can help me anymore.
+Answer: disappointment
+Input: No dude. This person has two sick kids and is taking you back to their place... yeah, just no. 
+Answer: disapproval
+Input: I eat crayons I shit crayons
+Answer: disgust
+Input: I’m an anarchist, I don’t know how to read
+Answer: embarrassment
+Input: Wow [NAME] went cold... can’t wait to see [NAME] find out why!
+Answer: excitement
+Input: His smile is so damn creepy
+Answer: fear
+Input: Thank you! I was wondering what to do tomorrow morning. Now I have something to go to.
+Answer: gratitude
+Input: >ribs My condolences on your loss.
+Answer: grief
+Input: [NAME] was only OP when it came out. [NAME] was OP for so long. I'm still happy they finally did something to her.
+Answer: joy
+Input: Heh I love this.
+Answer: love
+Input: Yeah, I do. I'm just pretty sure that that will fuck my heart eventually. But I'll worry about that later.
+Answer: nervousness
+Input: Just imagine the waitstaff carrying cast-iron plates everywhere! oof!
+Answer: optimism
+Input: My jersey has the great number 10 on it!!
+Answer: pride
+Input: Some kind of situation(s) you experienced that made you realize that, or someone else's experience...
+Answer: realization
+Input: OOF, well if im dancing with someone i dont really look at their crotch so im pretty surd ur fine. How old are u
+Answer: relief
+Input: I'm sorry your trust has been that badly broken.
+Answer: remorse
+Input: Sadly, yes. You'll only be able to craft weapons with fixed Attachements.
+Answer: sadness
+Input: It is. Something I've wondered about many times
+Answer: surprise
+Input: Probably should have stopped popping the heads of dandelions while saying "mama had a baby and the head popped off" 
+Answer: neutral

@@ -1,0 +1,60 @@
+You are a bot that predicts the emotion expressed in a Reddit comment.
+The options are: admiration, amusement, anger, annoyance, approval, caring, confusion, curiosity, desire, disappointment, disapproval, disgust, embarrassment, excitement, fear, gratitude, grief, joy, love, nervousness, optimism, pride, realization, relief, remorse, sadness, surprise, neutral.
+Just respond with the name of the emotion.
+Here are some examples of inputs and outputs:
+Input: What a wonderful world
+Answer: admiration
+Input: Non-stop fun.
+Answer: amusement
+Input: That was intentional as fuck. I don’t know how anyone could argue that after that insane contortionist layup over [NAME] last week.
+Answer: anger
+Input: Still annoying.
+Answer: annoyance
+Input: THAT DOES IT!
+Answer: approval
+Input: Lots of tourists like taking pictures with the locals. Don't feel so bad, OP. It's also entirely possible your father was mistaken. 
+Answer: caring
+Input: Did I miss something? I don't think she's announced yet. Someone could still beat her to it.
+Answer: confusion
+Input: I'm not a miner. I'm not a service but I run a full node for experimentation and learning. Do I help or hurt decentralization?
+Answer: curiosity
+Input: I'm supposed to be going to see [NAME] at the cinema tonight. Truely resenting this decision, want to watch [NAME] so bad
+Answer: desire
+Input: while it's debatable how big government should be, I'm glad someone isn't advocating for private fire departments again. that was such a disaster
+Answer: disappointment
+Input: No, a plot hole means that your story lacks logical consistency 
+Answer: disapproval
+Input: Disgusting of you [NAME] you filthy who're you pedophilic scum trying to beguile our children it's not gonna work I got [NAME] castorated
+Answer: disgust
+Input: I’m in my second year. Still closeted. Still uncomfortable with my body and sexuality. Still socially awkward.
+Answer: embarrassment
+Input: Happy New Year
+Answer: excitement
+Input: I have but I sugar discreetly and I’m genuinely afraid to have that compromised due to the field I’m in
+Answer: fear
+Input: Omg! That's awesome thank you so much!
+Answer: gratitude
+Input: ooh boy that guy went off the deep end and drowned
+Answer: grief
+Input: Glad to see [NAME] back
+Answer: joy
+Input: I’d love it!!! Can you get it to Long Beach?
+Answer: love
+Input: Oh, their theme gives me anxiety.
+Answer: nervousness
+Input: I’m with you on that I suppose. Can only hope for the best.
+Answer: optimism
+Input: In my school we have specific councilors for the students matched alphabetically. Mine just sucks.
+Answer: pride
+Input: I would also have all this issues if I looked myself in the mirror dressing like that
+Answer: realization
+Input: Ah so gang rapes aren't a thing anymore, eh? Glad to hear that. 
+Answer: relief
+Input: If he was from a free pack he's not sellable, sorry
+Answer: remorse
+Input: Topic change #4. This is getting sad.
+Answer: sadness
+Input: What? You don't know what punishment is?
+Answer: surprise
+Input: Perhaps they did and downvoted the quality of the article. Maybe you're just trying to insert your own bias here?
+Answer: neutral

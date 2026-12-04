@@ -1,0 +1,22 @@
+{
+  "inference_seconds": 0.8120827674865723,
+  "n": 9089,
+  "seconds_per_item": 8.934786747569285e-05,
+  "device": "cuda",
+  "system": "p1-mlp-indicator",
+  "config": {
+    "kind": "p1",
+    "hidden_dim": 128,
+    "dropout": 0.1,
+    "num_epochs": 10,
+    "patience": null,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001
+  },
+  "fold": 3,
+  "train_seconds": 38.51264023780823,
+  "best_epoch": 1,
+  "epochs_run": 10,
+  "trainable_parameters": 7530140
+}

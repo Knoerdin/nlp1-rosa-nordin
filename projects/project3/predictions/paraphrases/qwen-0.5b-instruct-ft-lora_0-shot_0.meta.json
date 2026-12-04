@@ -1,0 +1,28 @@
+{
+  "inference_seconds": 8.94521427154541,
+  "n": 2400,
+  "seconds_per_item": 0.003727172613143921,
+  "peak_gpu_mem_gb": 1.4063129425048828,
+  "device": "NVIDIA A100-SXM4-40GB",
+  "args": {
+    "input_path": "projects/project3/data/paraphrases/DipperParaphraser/0/paraphrases_for_generation.pkl",
+    "output_path": "projects/project3/predictions/paraphrases",
+    "examples_path": null,
+    "model_name": "qwen-0.5b-instruct",
+    "adapter_path": "projects/project3/lora-models",
+    "instruction_type": "0-shot",
+    "instruction": "default",
+    "num_examples_per_class": 1,
+    "example_order": "by_class",
+    "fold": 0,
+    "decoding": "greedy",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "retries": 3,
+    "max_new_tokens": 20,
+    "batch_size": 64,
+    "seed": 0,
+    "tag": null,
+    "device": "cuda"
+  }
+}
