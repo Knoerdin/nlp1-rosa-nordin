@@ -1,5 +1,5 @@
 """
-Helpers for the Results / Comparisons / Stress-test sections of project3.ipynb. Reads prediction files only.
+Helpers for analysis.ipynb (results, comparisons, resources, stress tests). Reads prediction files only.
 
 Every run (LLM or supervised baseline) is identified by (model, prompt) = the first two parts of its
 prediction file name, and is shown as "model | prompt".
@@ -18,7 +18,6 @@ from common import (DATA_DIR, PREDICTIONS_DIR, PROJECT3_DIR, REPO_ROOT, all_runs
 from part1.analysis import BenavoliCorrelatedT
 
 METRICS = ["accuracy", "macro_f1", "macro_precision", "macro_recall", "invalid_rate"]
-FIGURES_DIR = PROJECT3_DIR / "figures"
 
 
 def run_label(model, prompt):
@@ -99,6 +98,83 @@ def compare_with_saved_results():
             acc = list(json.loads(path.read_text())["accuracies"].values())
             rows[model] = {"saved CV accuracy": np.mean(acc), "saved std": np.std(acc)}
     return pd.DataFrame(rows).T
+
+
+def pooled(model, prompt, output_path=PREDICTIONS_DIR):
+    """(gold, predicted) labels of all folds of one run, concatenated."""
+    gold, pred = [], []
+    for preds in load_predictions(output_path, model, prompt).values():
+        gold += [v["label"] for v in preds.values()]
+        pred += [v["predicted_label"] for v in preds.values()]
+    return np.array(gold), np.array(pred)
+
+
+def majority_baseline(results_like_run=("p2-lstm-glove200", "supervised")):
+    """Always predicting the most frequent emotion of each fold's validation set (neutral): accuracy and macro-F1."""
+    from sklearn.metrics import f1_score
+    rows = []
+    for fold, preds in load_predictions(PREDICTIONS_DIR, *results_like_run).items():
+        gold = np.array([v["label"] for v in preds.values()])
+        majority = np.bincount(gold).argmax()
+        rows.append({"fold": fold, "accuracy": (gold == majority).mean(),
+                     "macro_f1": f1_score(gold, np.full_like(gold, majority), labels=sorted(set(gold)),
+                                          average="macro", zero_division=0)})
+    return pd.DataFrame(rows)
+
+
+def per_class_f1(runs, labels, output_path=PREDICTIONS_DIR):
+    """Emotion x run table of F1 (all folds pooled), with the share of each emotion in the data."""
+    from sklearn.metrics import f1_score
+    table = {}
+    for model, prompt in runs:
+        gold, pred = pooled(model, prompt, output_path)
+        if len(gold):
+            table[run_label(model, prompt)] = f1_score(gold, pred, labels=range(len(labels)), average=None,
+                                                       zero_division=0)
+    table = pd.DataFrame(table, index=labels)
+    gold, _ = pooled(*runs[-1], output_path)
+    table.insert(0, "share of data", np.bincount(gold, minlength=len(labels)) / len(gold))
+    return table.sort_values("share of data", ascending=False).round(3)
+
+
+def plot_per_class_f1(table):
+    fig, ax = plt.subplots(figsize=(1.6 * table.shape[1] + 3, 0.32 * len(table) + 1.5))
+    data = table.drop(columns="share of data")
+    im = ax.imshow(data.values, cmap="Blues", vmin=0, vmax=1, aspect="auto")
+    ax.set_xticks(range(data.shape[1]), [c.replace(" | ", "\n") for c in data.columns], fontsize=8)
+    ax.set_yticks(range(len(data)), [f"{e} ({s:.1%})" for e, s in zip(data.index, table["share of data"])],
+                  fontsize=8)
+    for i in range(data.shape[0]):
+        for j in range(data.shape[1]):
+            v = data.values[i, j]
+            ax.text(j, i, f"{v:.2f}", ha="center", va="center", fontsize=7, color="white" if v > 0.6 else "black")
+    fig.colorbar(im, ax=ax, label="F1")
+    ax.set_title("F1 per emotion (all folds pooled); emotions sorted by frequency")
+    fig.tight_layout()
+    return fig
+
+
+def prediction_distribution(runs, labels, output_path=PREDICTIONS_DIR):
+    """Share of predictions per emotion for each run, next to the true share (shows label bias)."""
+    out = {}
+    for model, prompt in runs:
+        gold, pred = pooled(model, prompt, output_path)
+        if not len(gold):
+            continue
+        out.setdefault("true labels", pd.Series(gold).map(labels.__getitem__).value_counts(normalize=True))
+        out[run_label(model, prompt)] = pd.Series(pred).map(
+            lambda p: labels[p] if p >= 0 else "(no emotion found)").value_counts(normalize=True)
+    return pd.DataFrame(out).fillna(0).sort_values("true labels", ascending=False).round(3)
+
+
+def top_confusions(model, prompt, labels, n=10, output_path=PREDICTIONS_DIR):
+    """The n most frequent (true, predicted) mistakes of a run, all folds pooled."""
+    gold, pred = pooled(model, prompt, output_path)
+    wrong = pd.DataFrame({"true": gold, "predicted": pred})[gold != pred]
+    counts = wrong.value_counts().head(n).reset_index(name="count")
+    counts["share of all mistakes"] = (counts["count"] / len(wrong)).round(3)
+    name = lambda i: labels[i] if i >= 0 else "(no emotion found)"
+    return counts.assign(true=counts["true"].map(name), predicted=counts["predicted"].map(name))
 
 
 # ---------------------------------------------------------------- resources
@@ -250,8 +326,3 @@ def paraphrase_quality(items):
         "word overlap, share > 0.8": np.mean(np.array(overlap) > 0.8),
         "length ratio (para / orig), median": np.median(ratio),
     }).round(3)
-
-
-def save(fig, name):
-    FIGURES_DIR.mkdir(parents=True, exist_ok=True)
-    fig.savefig(FIGURES_DIR / f"{name}.png", dpi=200, bbox_inches="tight")
